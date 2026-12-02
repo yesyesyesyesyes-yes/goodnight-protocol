@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11101d">
+  <meta name="description" content="A small goodnight transmission, just for you.">
+  <title>Goodnight Protocol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <span class="star star-a">✦</span><span class="star star-b">·</span>
+    <span class="star star-c">✧</span><span class="star star-d">·</span>
+    <span class="star star-e">✦</span><span class="star star-f">·</span>
+    <span class="moon"></span>
+  </div>
+  <main class="shell">
+    <div class="topline"><span class="status-dot"></span> NIGHT TRANSMISSION <span class="version">NO. 001</span></div>
+    <section class="panel" aria-live="polite">
+      <div class="tiny-label" id="eyebrow">A MESSAGE HAS ARRIVED</div>
+      <div class="illustration" id="illustration" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet">☾</div><span class="float-heart">♡</span>
+      </div>
+      <h1 id="heading">Hey, you.</h1>
+      <p id="copy">Before you disappear into sleep, I have a tiny thing for you.</p>
+      <div class="progress" aria-label="Message progress"><span id="progress-fill"></span></div>
+      <div class="step-count" id="step-count">TAP TO BEGIN · 01 / 06</div>
+      <button id="next-button" type="button">Open transmission <span aria-hidden="true">↗</span></button>
+      <p class="footnote" id="footnote">Completely unofficial. Very important, though.</p>
+    </section>
+    <footer>MADE OF PIXELS &amp; A LITTLE BIT OF THOUGHT <span>♥</span></footer>
+  </main>
+</body>
+</html>
